@@ -11,6 +11,7 @@ A chief-of-staff app for students that works before you ask. Site: [momentumstud
 **How it works.** Expo (React Native) app → Fastify server → Postgres.
 
 **Numbers** (source: git and the GitHub API, 1 Dec 2026)
+
 - 153 commits, 30 Sep → 30 Nov 2026
 - ~30k lines of code (tokei)
 
